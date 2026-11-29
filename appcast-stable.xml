@@ -4,12 +4,12 @@
     <title>Story Starter (stable)</title>
     <item>
       <title>Version 0.1.0</title>
-      <pubDate>Thu, 26 Nov 2026 14:10:13 +0000</pubDate>
-      <sparkle:version>20</sparkle:version>
+      <pubDate>Sun, 29 Nov 2026 06:34:01 +0000</pubDate>
+      <sparkle:version>24</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Sign-in: the wait after wrong passwords counts down; on a shared computer each account sees its own stories; signing out asks first.</li><li>Fixes from a full review: Script, Boards, Characters, Trash, Preferences and Help.</li><li>Printing explains why macOS asks about your network, and the window keeps its size.</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build20-mac/Story-Starter-0.1.0-build20.zip" length="52128945" type="application/octet-stream" sparkle:edSignature="i79PPrPbGpsEOIIo4ASwEoneH9RXeEsGSWPg3CiD74PUCItTbhl03RSGeEBwvwXfNk+YSKod4zeJG2kOZywKDA=="/>
+      <description><![CDATA[<ul><li>Signing in: clearer messages when you are offline or the connection is slow (it gives up after 15 seconds), a visible “Signing in…” on the button, and Privacy Policy is now a link.</li><li>Account screens: no stale “verification sent” note once you have verified, a wrong password is reported once when deleting an account, and an empty library explains that other accounts’ stories are hidden.</li><li>Fixes from a full walkthrough: File menu items work right after signing in, Esc closes Change password and Change email, cleaner Markdown export, restored stories are named “(imported)”, menus open on a click, and very long documents preview much faster.</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build24-mac/Story-Starter-0.1.0-build24.zip" length="52133950" type="application/octet-stream" sparkle:edSignature="GvJiIL/iD0SCjwehZcdRf5m3npjrH11r7mePQu7cXjaVhALavbo3cXFDx6LgcBYYo0kSgCEwVpY9ytUQuII+BA=="/>
     </item>
   </channel>
 </rss>
