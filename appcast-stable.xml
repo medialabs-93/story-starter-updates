@@ -4,12 +4,12 @@
     <title>Story Starter (stable)</title>
     <item>
       <title>Version 0.1.0</title>
-      <pubDate>Sun, 29 Nov 2026 06:34:01 +0000</pubDate>
-      <sparkle:version>24</sparkle:version>
+      <pubDate>Mon, 30 Nov 2026 01:37:11 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Signing in: clearer messages when you are offline or the connection is slow (it gives up after 15 seconds), a visible “Signing in…” on the button, and Privacy Policy is now a link.</li><li>Account screens: no stale “verification sent” note once you have verified, a wrong password is reported once when deleting an account, and an empty library explains that other accounts’ stories are hidden.</li><li>Fixes from a full walkthrough: File menu items work right after signing in, Esc closes Change password and Change email, cleaner Markdown export, restored stories are named “(imported)”, menus open on a click, and very long documents preview much faster.</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build24-mac/Story-Starter-0.1.0-build24.zip" length="52133950" type="application/octet-stream" sparkle:edSignature="GvJiIL/iD0SCjwehZcdRf5m3npjrH11r7mePQu7cXjaVhALavbo3cXFDx6LgcBYYo0kSgCEwVpY9ytUQuII+BA=="/>
+      <description><![CDATA[<ul><li>Typing works right after Rename and Add fact</li><li>Typing ( or ) in a screenplay parenthetical steps over the bracket already there</li><li>Chapter Move up and Move down are greyed out at the ends</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build26-mac/Story-Starter-0.1.0-build26.zip" length="52139825" type="application/octet-stream" sparkle:edSignature="t7ZHTKQ3oaZ9V5J5sxXwU8SiggrieBJp5UV8jKpwx3PyH9EunBMwHDhgfutADIdv945zJuTGaq/ynjtC7/+SCA=="/>
     </item>
   </channel>
 </rss>
