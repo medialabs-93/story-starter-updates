@@ -4,12 +4,12 @@
     <title>Story Starter (stable)</title>
     <item>
       <title>Version 0.1.0</title>
-      <pubDate>Tue, 01 Dec 2026 14:39:31 +0000</pubDate>
-      <sparkle:version>27</sparkle:version>
+      <pubDate>Wed, 02 Dec 2026 14:22:43 +0000</pubDate>
+      <sparkle:version>28</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Script page: a speech can no longer be left without its cue by pasting, Backspace, a type change or a page break; pasting a copied line keeps the line it lands on; Chinese, Japanese and Korean input is no longer interrupted by Return, Tab or Esc; Replace continues from the caret and no longer replaces a match on another page.</li><li>Fountain and Final Draft: italics next to a slash no longer hide the rest of the script; a first line like &quot;Day 1:&quot; is no longer taken for a title page; Final Draft import keeps bold, italic and underline and files the title page correctly; revision marks stay on the right line in every script and alphabet; stage-play scenes show in the rail and the reports.</li><li>Everywhere else: deleting a chapter keeps the book's order and its scenes join the neighbouring chapter; a scene added from Outline or Cards joins its chapter; &quot;Appears in&quot; numbers match the manuscript; Library search and sort ignore accents; the Windows updater works for user names with accented letters; Help updated to match.</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build27-mac/Story-Starter-0.1.0-build27.zip" length="52228042" type="application/octet-stream" sparkle:edSignature="JuX6i1OB2yK7500YzrfyYFPAepYiFW+bsbcNc23FisxLooS6FiSwO/lXcg5zE4fK+411QsLg0ablSNWBUhNiDQ=="/>
+      <description><![CDATA[<ul><li>Double-click the title bar to zoom the window, as in other Mac apps</li><li>Menus and pick lists now open below their button instead of covering it</li><li>Story files have their own icon in Finder</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build28-mac/Story-Starter-0.1.0-build28.zip" length="52347959" type="application/octet-stream" sparkle:edSignature="nJYj4erN2ESQPqPiABquhrUzjb3Do8PH+v36wGAdysw4yK/lduvip+cJekqhAqgfEcVug+w7EMOz5eYmZhOgDQ=="/>
     </item>
   </channel>
 </rss>
