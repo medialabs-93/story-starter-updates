@@ -4,12 +4,12 @@
     <title>Story Starter (stable)</title>
     <item>
       <title>Version 0.1.0</title>
-      <pubDate>Wed, 02 Dec 2026 14:22:43 +0000</pubDate>
-      <sparkle:version>28</sparkle:version>
+      <pubDate>Thu, 03 Dec 2026 04:51:22 +0000</pubDate>
+      <sparkle:version>29</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Double-click the title bar to zoom the window, as in other Mac apps</li><li>Menus and pick lists now open below their button instead of covering it</li><li>Story files have their own icon in Finder</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build28-mac/Story-Starter-0.1.0-build28.zip" length="52347959" type="application/octet-stream" sparkle:edSignature="nJYj4erN2ESQPqPiABquhrUzjb3Do8PH+v36wGAdysw4yK/lduvip+cJekqhAqgfEcVug+w7EMOz5eYmZhOgDQ=="/>
+      <description><![CDATA[<ul><li>Link a board to a character or a world note from the board's toolbar</li><li>Choose a character's photo or a world note's picture from a linked board</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build29-mac/Story-Starter-0.1.0-build29.zip" length="52393155" type="application/octet-stream" sparkle:edSignature="9uLDcrIryO0f1x02McExqhUrfIFDw4VX7b4cRusUzeeS/uMlzaj+mjuEboQ6A1kNn1yGFu1yIeXzKDxE90RBCA=="/>
     </item>
   </channel>
 </rss>
