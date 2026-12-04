@@ -4,12 +4,12 @@
     <title>Story Starter (stable)</title>
     <item>
       <title>Version 0.1.0</title>
-      <pubDate>Thu, 03 Dec 2026 21:33:29 +0000</pubDate>
-      <sparkle:version>30</sparkle:version>
+      <pubDate>Fri, 04 Dec 2026 05:43:04 +0000</pubDate>
+      <sparkle:version>31</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Typewriter mode looks like a typewriter: paper on a roller, with a pointer over each letter</li><li>Typewriter mode offers its sounds, and a bell rings near the end of each line</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build30-mac/Story-Starter-0.1.0-build30.zip" length="52628744" type="application/octet-stream" sparkle:edSignature="4QeXH9wTIwQ4gGnRNoACnkNvlFRnp2vP9o2SujGdwQflpAljujv5OZbLB1FlnN2LSQH0XUsl8sYYv6UO799dAw=="/>
+      <description><![CDATA[<ul><li>A world note and a character's profile show the pictures on their linked boards</li><li>The World Wall shows a board's picture for a note that has none of its own</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build31-mac/Story-Starter-0.1.0-build31.zip" length="52624498" type="application/octet-stream" sparkle:edSignature="jln/FD7tyhU/Q48vCxZyJ7dXXU97VB5ii7O6DZvl4kPph0PIrERao6zpIlYIfAi1Gv+htC4sj89gBuYdEtqRBw=="/>
     </item>
   </channel>
 </rss>
