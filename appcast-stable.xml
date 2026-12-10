@@ -4,12 +4,12 @@
     <title>Story Starter (stable)</title>
     <item>
       <title>Version 0.1.0</title>
-      <pubDate>Tue, 08 Dec 2026 01:40:52 +0000</pubDate>
-      <sparkle:version>33</sparkle:version>
+      <pubDate>Thu, 10 Dec 2026 00:14:13 +0000</pubDate>
+      <sparkle:version>34</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Importing several stories names every file that did not come back, and any missing pictures</li><li>File &gt; Import &gt; Backup Folder brings a whole backup back</li><li>Typewriter mode keeps your place, shows Find matches, and always has a way out of full screen</li><li>Pick-lists open at your current choice</li><li>Board links are kept when an older version saves the story</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build33-mac/Story-Starter-0.1.0-build33.zip" length="52659530" type="application/octet-stream" sparkle:edSignature="h2Hp9qEViSuRBfewLNB/FCmebr1jlbVwbFHVd8gGmfuS537wQteCwKnpMIPWjsZTm/3Qyivw0TFCNL0OktoaBg=="/>
+      <description><![CDATA[<ul><li>The blinking caret in every text box is now the height of the letters, as a Mac or Windows text box draws it</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build34-mac/Story-Starter-0.1.0-build34.zip" length="52672561" type="application/octet-stream" sparkle:edSignature="CV8ywswykhxUpG7vyk7JRTnwLY2C7gg1lwkwIl6wCNBseXjSa/R0IhM+D+NnlUyrpX5RrnjjTuV9RCF8LgXtBQ=="/>
     </item>
   </channel>
 </rss>
