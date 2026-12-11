@@ -4,12 +4,12 @@
     <title>Story Starter (developer)</title>
     <item>
       <title>Version 0.1.8</title>
-      <pubDate>Fri, 11 Dec 2026 18:39:35 +0000</pubDate>
-      <sparkle:version>37</sparkle:version>
+      <pubDate>Fri, 11 Dec 2026 22:42:56 +0000</pubDate>
+      <sparkle:version>39</sparkle:version>
       <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Sharing waits until your story is really in the cloud: no invitations before that, and nobody can join an unfinished upload</li><li>Sync problems are written to the app's log (Preferences &gt; Log files)</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.8-build37-mac-developer/Story-Starter-0.1.8-build37-developer.zip" length="53560333" type="application/octet-stream" sparkle:edSignature="lPmSFItsDGXU8QYkrUBReAbMJY4NlbjRimaKULIw5m8k6nNmJBZqw4+IlMpUks4wMg9SrpEV3JtXn82F2cIHCQ=="/>
+      <description><![CDATA[<ul><li>The sync status and the notifications bell are at the top of the window, beside Search</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.8-build39-mac-developer/Story-Starter-0.1.8-build39-developer.zip" length="53559691" type="application/octet-stream" sparkle:edSignature="jfN/1WbQMlci8OB96eodKP0jfIQ0zcF6rHcsBT16k4iefzyysAeehV5DDEqqLgfUdaMvTiUBcJXIo88Eu03nBg=="/>
     </item>
   </channel>
 </rss>
