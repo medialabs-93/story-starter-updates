@@ -4,12 +4,12 @@
     <title>Story Starter (developer)</title>
     <item>
       <title>Version 0.1.8</title>
-      <pubDate>Fri, 11 Dec 2026 16:53:08 +0000</pubDate>
-      <sparkle:version>36</sparkle:version>
+      <pubDate>Fri, 11 Dec 2026 18:39:35 +0000</pubDate>
+      <sparkle:version>37</sparkle:version>
       <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Pictures travel with live sync: character photos, World pictures and storyboard panels</li><li>Storyboard panels, extra scripts and Working now are shared with teammates</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.8-build36-mac-developer/Story-Starter-0.1.8-build36-developer.zip" length="53557566" type="application/octet-stream" sparkle:edSignature="Haev8X4bCroYzDjVhAof1dam8C9lpxySwXjHz7efgu56mlmtVs66lh9TkAU0WieFkQSsQByqe3wLVEM/7FrlBg=="/>
+      <description><![CDATA[<ul><li>Sharing waits until your story is really in the cloud: no invitations before that, and nobody can join an unfinished upload</li><li>Sync problems are written to the app's log (Preferences &gt; Log files)</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.8-build37-mac-developer/Story-Starter-0.1.8-build37-developer.zip" length="53560333" type="application/octet-stream" sparkle:edSignature="lPmSFItsDGXU8QYkrUBReAbMJY4NlbjRimaKULIw5m8k6nNmJBZqw4+IlMpUks4wMg9SrpEV3JtXn82F2cIHCQ=="/>
     </item>
   </channel>
 </rss>
