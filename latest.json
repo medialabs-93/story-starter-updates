@@ -28,19 +28,19 @@
     },
     "stable": {
       "version": "0.1.0",
-      "build": 19,
-      "released": "2026-11-24",
+      "build": 41,
+      "released": "2026-12-14",
       "notes": [
-        "First public beta of Story Starter: write screenplays offline, with a script PDF scene-number option"
+        "Public Beta update: the Script fix for Append on a linked script, fixes from walkthroughs of the Mac builds, offline sign-in wording, and more"
       ],
       "downloads": {
         "windows": {
-          "url": "https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build19/StoryStarter-Setup-0.1.0-build19.exe",
-          "sha256": "c4ddd071f8f09b11a7a16ce76d4090d3fb2f8723f0f5c8a14e17f8015c9d213f",
-          "size": 47230980,
+          "url": "https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build41/StoryStarter-Setup-0.1.0-build41.exe",
+          "sha256": "3a27916987fc3030b52ea28035c57b5360e205c4f2b05fc000c040f2f4871a77",
+          "size": 47517069,
           "kind": "public",
           "backend": "production",
-          "signature": "YgCQUO9TZmo5qIZ7AjTgh+pLiK1EgeyEW/OETxrxqNVbdHJjDFkp+KVuVwzwkoK1Z2jn+08we5MAtTMFJRb7Dg=="
+          "signature": "65URbLm+EFB1wAgikgbFB7zCf4MqZjNVwJc2nsMYLLwjEdKTx7zolDe9f09Imj99fs7RI41SSY/TQBo01A2XAg=="
         }
       }
     }
