@@ -2,27 +2,20 @@
   "schema": 1,
   "channels": {
     "developer": {
-      "version": "0.1.7",
-      "build": 15,
-      "released": "2026-11-10",
+      "version": "0.1.9",
+      "build": 42,
+      "released": "2026-12-14",
       "notes": [
-        "Share a story with other people and edit it together: invite them by email from File > Cloud > Share (a test release of sharing)",
-        "The Library card, the sync chip and Members say who last edited a shared story and when",
-        "Keyboard shortcuts are in Preferences",
-        "Scenes can be deleted from the Outline (button or right-click) with Undo",
-        "Free Write: rename a page in place (double-click or F2), right-click for Rename and Delete",
-        "Text is no longer cut off at large text sizes or in a small window",
-        "Script: one line-type menu in a small window; Write, Preview and Fountain are one switch",
-        "Cards has an Add scene button"
+        "Developer 0.1.9: sharing and account safeguards from the cloud audit, a character photo that travels with the story, Typewriter mode, board pictures on world notes and profiles, and more"
       ],
       "downloads": {
         "windows": {
-          "url": "https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.7-build15-developer/StoryStarter-Developer-Setup-0.1.7-build15.exe",
-          "sha256": "dbf22b30d87336722e7fa55c8fbecb912cd7f9f940fea7689bae8e1cdd240876",
-          "size": 46137835,
+          "url": "https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build42-developer/StoryStarter-Developer-Setup-0.1.9-build42.exe",
+          "sha256": "05caa7424e96ef16dd7c6f6514fa90af264db032139fa402271bd6dfd079686b",
+          "size": 47848167,
           "kind": "developer",
           "backend": "production",
-          "signature": "PA5msWAAdezp5rLZMO0Ra5pw/DJvbspYNRzgstWRdacQKySNzZRzGHePRNXyraHqCR4GpWYeahPUUHStuCrgDQ=="
+          "signature": "Wki47Wvq/6NYYE5ziBWdXguaZXRfREKIyfIvBLs+wH6Mn8Ch3HqbcxBNjalV55QQP7hbYbejscEZ9wRZz0aaBw=="
         }
       }
     },
