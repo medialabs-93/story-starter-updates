@@ -21,19 +21,19 @@
     },
     "stable": {
       "version": "0.1.0",
-      "build": 41,
-      "released": "2026-12-14",
+      "build": 43,
+      "released": "2026-12-17",
       "notes": [
-        "Public Beta update: the Script fix for Append on a linked script, fixes from walkthroughs of the Mac builds, offline sign-in wording, and more"
+        "Public Beta update: Freethought, your boards in tabs across the top of one page, with every idea on a board (ideas that had no board are kept on an Ideas board); rename a scene right in the scene list or in the heading above its text (double-click, F2, or Rename… in the right-click menu); refreshed Help pictures; on Windows, a fix for the app closing by itself just after it starts"
       ],
       "downloads": {
         "windows": {
-          "url": "https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build41/StoryStarter-Setup-0.1.0-build41.exe",
-          "sha256": "3a27916987fc3030b52ea28035c57b5360e205c4f2b05fc000c040f2f4871a77",
-          "size": 47517069,
+          "url": "https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build43/StoryStarter-Setup-0.1.0-build43.exe",
+          "sha256": "adb4e4bf310d1903cfab0165b0ffdea7fa2604dbade51f71c22fa92f2684b276",
+          "size": 47449843,
           "kind": "public",
           "backend": "production",
-          "signature": "65URbLm+EFB1wAgikgbFB7zCf4MqZjNVwJc2nsMYLLwjEdKTx7zolDe9f09Imj99fs7RI41SSY/TQBo01A2XAg=="
+          "signature": "IGBCMA+pMpdPki9Da3dL34A0yg9BKduyy6dZnklFw1tUKGMaSt5twS4or9SuCrGmDRef+WCY0t7wZEAfo7vZDw=="
         }
       }
     }
