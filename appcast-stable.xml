@@ -4,12 +4,12 @@
     <title>Story Starter (stable)</title>
     <item>
       <title>Version 0.1.0</title>
-      <pubDate>Thu, 10 Dec 2026 00:14:13 +0000</pubDate>
-      <sparkle:version>34</sparkle:version>
+      <pubDate>Fri, 18 Dec 2026 00:22:53 +0000</pubDate>
+      <sparkle:version>41</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>The blinking caret in every text box is now the height of the letters, as a Mac or Windows text box draws it</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build34-mac/Story-Starter-0.1.0-build34.zip" length="52672561" type="application/octet-stream" sparkle:edSignature="CV8ywswykhxUpG7vyk7JRTnwLY2C7gg1lwkwIl6wCNBseXjSa/R0IhM+D+NnlUyrpX5RrnjjTuV9RCF8LgXtBQ=="/>
+      <description><![CDATA[<ul><li>Boards and Ideas are now one place, Freethought: your boards are tabs across the top, and you can add ideas inside any board</li><li>Rename a scene right where you see it: double-click its title in the list or the heading above its text, press F2, or choose Rename… from its right-click menu</li><li>Fixes a problem when adding to a linked script, and the Help guide pictures match the new layout</li><li>Stories you save in this version cannot be opened by earlier betas, so update every computer you use</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build41-mac/Story-Starter-0.1.0-build41.zip" length="52877134" type="application/octet-stream" sparkle:edSignature="2Sg+6DmR5RuiHS/Q6yYusUOo+cGww4hZs2hv2g/a3VMxxUsgYs215wQXdzkJCO3LDRr7MoPQZR+GZEmx4RK3BQ=="/>
     </item>
   </channel>
 </rss>
