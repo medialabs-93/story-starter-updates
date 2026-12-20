@@ -4,12 +4,12 @@
     <title>Story Starter (developer)</title>
     <item>
       <title>Version 0.1.9</title>
-      <pubDate>Sun, 20 Dec 2026 04:59:59 +0000</pubDate>
-      <sparkle:version>46</sparkle:version>
+      <pubDate>Sun, 20 Dec 2026 18:19:07 +0000</pubDate>
+      <sparkle:version>47</sparkle:version>
       <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Simpler Script toolbar: one line-type menu, a View menu, and Title page, Import, Generate from scenes and Reports under •••</li><li>The sidebar card shows pages for a story that is mostly script</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build46-mac-developer/Story-Starter-0.1.9-build46-developer.zip" length="53968904" type="application/octet-stream" sparkle:edSignature="seLmDs5CPTedmiAKKdzJ24mqLIOrIG+P+kwqoZzioKJ/UY6/cGueKDcPqwmmiILGMivAo8OYQwsJh/sHk3tXBw=="/>
+      <description><![CDATA[<ul><li>Classic look: one set of page names (Ideas, Outline, Write), and Write opens the way your story is written (prose or script)</li><li>New story asks what you're writing</li><li>Preferences in six short pages, with Find a setting</li><li>Tidier fields, buttons and lists across the app</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build47-mac-developer/Story-Starter-0.1.9-build47-developer.zip" length="54018255" type="application/octet-stream" sparkle:edSignature="sBcj6t7m/MDdTlbx2JoWcuLRSPUScC4rArJu6rtDw2Zh5WdV6ebbBNzeCG9S+U81G6S02aPxl6nLcAvwugscAw=="/>
     </item>
   </channel>
 </rss>
