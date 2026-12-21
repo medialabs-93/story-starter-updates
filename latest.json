@@ -25,19 +25,19 @@
     },
     "stable": {
       "version": "0.1.0",
-      "build": 43,
-      "released": "2026-12-17",
+      "build": 49,
+      "released": "2026-12-21",
       "notes": [
-        "Public Beta update: Freethought, your boards in tabs across the top of one page, with every idea on a board (ideas that had no board are kept on an Ideas board); rename a scene right in the scene list or in the heading above its text (double-click, F2, or Rename… in the right-click menu); refreshed Help pictures; on Windows, a fix for the app closing by itself just after it starts"
+        "Public Beta update: the Script page has a simpler toolbar and a pages card; clicking a dialogue or action line no longer reflows it; the yellow outline that appeared around the window while typing is gone"
       ],
       "downloads": {
         "windows": {
-          "url": "https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build43/StoryStarter-Setup-0.1.0-build43.exe",
-          "sha256": "adb4e4bf310d1903cfab0165b0ffdea7fa2604dbade51f71c22fa92f2684b276",
-          "size": 47449843,
+          "url": "https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build49/StoryStarter-Setup-0.1.0-build49.exe",
+          "sha256": "bca3a4f7c0763beaf8ec512452d888d109855940f84692b612ecc668055a6082",
+          "size": 47471804,
           "kind": "public",
           "backend": "production",
-          "signature": "IGBCMA+pMpdPki9Da3dL34A0yg9BKduyy6dZnklFw1tUKGMaSt5twS4or9SuCrGmDRef+WCY0t7wZEAfo7vZDw=="
+          "signature": "gQr+tkp5yuboylc8FrqIcfIZYY2YSNAA3jwKspTDXm+aDNWKiNTk8hcJZ/g+8PPu0ilcDe+4U8CnWTDrEXzPBA=="
         }
       }
     }
