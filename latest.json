@@ -3,19 +3,23 @@
   "channels": {
     "developer": {
       "version": "0.1.9",
-      "build": 42,
-      "released": "2026-12-14",
+      "build": 48,
+      "released": "2026-12-21",
       "notes": [
-        "Developer 0.1.9: sharing and account safeguards from the cloud audit, a character photo that travels with the story, Typewriter mode, board pictures on world notes and profiles, and more"
+        "Developer 0.1.9 update: the Classic interface (switch it on in Preferences > Interface): six short Preferences pages, one Write page, Outline by chapter, and New story asks what kind of story it is",
+        "Writers' chat: the chat button, quick panel and Online/Offline switch; writers who join later read the earlier All writers messages",
+        "Freethought: your boards in tabs across the top of one page; colour-code scenes and chapters; rename scenes in the list or the heading",
+        "Script page: a simpler toolbar on one row; clicking a line no longer reflows it; the yellow outline no longer shows while typing",
+        "Sync and sharing fixes, and on Windows a fix for the app closing by itself just after it starts"
       ],
       "downloads": {
         "windows": {
-          "url": "https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build42-developer/StoryStarter-Developer-Setup-0.1.9-build42.exe",
-          "sha256": "05caa7424e96ef16dd7c6f6514fa90af264db032139fa402271bd6dfd079686b",
-          "size": 47848167,
+          "url": "https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build48-developer/StoryStarter-Developer-Setup-0.1.9-build48.exe",
+          "sha256": "8dd8b06fac8b84ffaeacde0a2d4b1340db531d76320f00e9cc13d0971b3926e4",
+          "size": 47856053,
           "kind": "developer",
           "backend": "production",
-          "signature": "Wki47Wvq/6NYYE5ziBWdXguaZXRfREKIyfIvBLs+wH6Mn8Ch3HqbcxBNjalV55QQP7hbYbejscEZ9wRZz0aaBw=="
+          "signature": "bbJvZlEPybYk6LTxBwa9r8t49mw4sClOUjtnTxnb8fkf9gU6vmclA0iW/NjfpqQ5n1JSo/HvPxjPqKZXz0aVBg=="
         }
       }
     },
