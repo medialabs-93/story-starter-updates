@@ -4,12 +4,12 @@
     <title>Story Starter (stable)</title>
     <item>
       <title>Version 0.1.0</title>
-      <pubDate>Fri, 18 Dec 2026 06:12:39 +0000</pubDate>
-      <sparkle:version>42</sparkle:version>
+      <pubDate>Mon, 21 Dec 2026 06:00:24 +0000</pubDate>
+      <sparkle:version>49</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Colour-code your scenes and chapters in the Write page: right-click, Colour…, six colours, each with its own shape</li><li>Boards: the edge arrows and the &quot;items out of view&quot; count now include the ideas on the board</li><li>Sharing and syncing reliability fixes (picture names, picture checks, sign-in terms re-check)</li><li>Stories you save in this version cannot be opened by earlier betas</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build42-mac/Story-Starter-0.1.0-build42.zip" length="52884530" type="application/octet-stream" sparkle:edSignature="sxykOllUXdcY8aBFzRWfUUlXY/dGtCU3FGvHjV7yc8ViZnNsQDWMt/M/r6mqnvLhqm/X+YLu0Qt11Shi6BhxAA=="/>
+      <description><![CDATA[<ul><li>Clicking a dialogue or action line no longer reflows it. The yellow outline that appeared around the window while typing is gone. The Script page has a simpler toolbar and a pages card.</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build49-mac/Story-Starter-0.1.0-build49.zip" length="52953806" type="application/octet-stream" sparkle:edSignature="c/u4diF2Y+TdXGOd3J8KaqgXXt0FUTDvLl0PgFuXzIv9KB6tvOkVOEbsOcgxYF6C8uB6V5Um3ffdLR/zz25TCw=="/>
     </item>
   </channel>
 </rss>
