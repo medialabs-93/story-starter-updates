@@ -4,12 +4,12 @@
     <title>Story Starter (developer)</title>
     <item>
       <title>Version 0.1.9</title>
-      <pubDate>Mon, 21 Dec 2026 05:49:14 +0000</pubDate>
-      <sparkle:version>48</sparkle:version>
+      <pubDate>Mon, 21 Dec 2026 17:55:59 +0000</pubDate>
+      <sparkle:version>50</sparkle:version>
       <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Script page (Classic): the header and toolbar on one row, the toolbar centred over the page; the Scenes list and This script each fold to a slim strip; page and word counts under the page</li><li>Clicking a line in the script no longer changes how it looks (line breaks, dashes and quotes stay as drawn)</li><li>The yellow ring around the page shows only when you arrive with the keyboard, not while you type or after a click</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build48-mac-developer/Story-Starter-0.1.9-build48-developer.zip" length="54031120" type="application/octet-stream" sparkle:edSignature="BS704kT0kgYixvkMt1QWgG5VJwd6wBegQ2s3+M16DxB84g8B/bGHvprP6eJKKShDAzOqaBBlXcCd2pzCR3jFAA=="/>
+      <description><![CDATA[<ul><li>Freethought: Cut, Copy and Paste a card or an idea, and paste it on another board (Cmd+X, Cmd+C, Cmd+V, the Edit menu, or the Paste button)</li><li>A pasted idea keeps its text and colour; Undo takes a paste back off</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build50-mac-developer/Story-Starter-0.1.9-build50-developer.zip" length="54049455" type="application/octet-stream" sparkle:edSignature="qeuBhwKDlI8IzM53hPhM2OJW2i0wwelUzF+ZZA054QjzN/Ao1spCGX+UUWpqHOjle/HLgjahZy1g260cTEPrCw=="/>
     </item>
   </channel>
 </rss>
