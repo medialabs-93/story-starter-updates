@@ -4,12 +4,12 @@
     <title>Story Starter (developer)</title>
     <item>
       <title>Version 0.1.9</title>
-      <pubDate>Sun, 20 Dec 2026 18:19:07 +0000</pubDate>
-      <sparkle:version>47</sparkle:version>
+      <pubDate>Mon, 21 Dec 2026 05:49:14 +0000</pubDate>
+      <sparkle:version>48</sparkle:version>
       <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Classic look: one set of page names (Ideas, Outline, Write), and Write opens the way your story is written (prose or script)</li><li>New story asks what you're writing</li><li>Preferences in six short pages, with Find a setting</li><li>Tidier fields, buttons and lists across the app</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build47-mac-developer/Story-Starter-0.1.9-build47-developer.zip" length="54018255" type="application/octet-stream" sparkle:edSignature="sBcj6t7m/MDdTlbx2JoWcuLRSPUScC4rArJu6rtDw2Zh5WdV6ebbBNzeCG9S+U81G6S02aPxl6nLcAvwugscAw=="/>
+      <description><![CDATA[<ul><li>Script page (Classic): the header and toolbar on one row, the toolbar centred over the page; the Scenes list and This script each fold to a slim strip; page and word counts under the page</li><li>Clicking a line in the script no longer changes how it looks (line breaks, dashes and quotes stay as drawn)</li><li>The yellow ring around the page shows only when you arrive with the keyboard, not while you type or after a click</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build48-mac-developer/Story-Starter-0.1.9-build48-developer.zip" length="54031120" type="application/octet-stream" sparkle:edSignature="BS704kT0kgYixvkMt1QWgG5VJwd6wBegQ2s3+M16DxB84g8B/bGHvprP6eJKKShDAzOqaBBlXcCd2pzCR3jFAA=="/>
     </item>
   </channel>
 </rss>
