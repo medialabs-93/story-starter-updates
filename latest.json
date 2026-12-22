@@ -3,23 +3,22 @@
   "channels": {
     "developer": {
       "version": "0.1.9",
-      "build": 48,
-      "released": "2026-12-21",
+      "build": 53,
+      "released": "2026-12-22",
       "notes": [
-        "Developer 0.1.9 update: the Classic interface (switch it on in Preferences > Interface): six short Preferences pages, one Write page, Outline by chapter, and New story asks what kind of story it is",
-        "Writers' chat: the chat button, quick panel and Online/Offline switch; writers who join later read the earlier All writers messages",
-        "Freethought: your boards in tabs across the top of one page; colour-code scenes and chapters; rename scenes in the list or the heading",
-        "Script page: a simpler toolbar on one row; clicking a line no longer reflows it; the yellow outline no longer shows while typing",
-        "Sync and sharing fixes, and on Windows a fix for the app closing by itself just after it starts"
+        "Freethought: Cut, Copy and Paste a card or an idea, and paste it on another board (Ctrl+X, Ctrl+C, Ctrl+V, the Edit menu, or the Paste button); a pasted idea keeps its text and colour, and Undo takes a paste back off",
+        "Outline: Link to a script… pairs your scenes with the headings of a script you've already written; an empty Outline says how to add scenes first",
+        "Script page: zoom always in sight (− 100% +, or Ctrl + =, Ctrl + - and Ctrl + 0)",
+        "Reports open in the app, in a big window that shows how many pages they came to, with Save PDF… and Print…"
       ],
       "downloads": {
         "windows": {
-          "url": "https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build48-developer/StoryStarter-Developer-Setup-0.1.9-build48.exe",
-          "sha256": "8dd8b06fac8b84ffaeacde0a2d4b1340db531d76320f00e9cc13d0971b3926e4",
-          "size": 47856053,
+          "url": "https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build53-developer/StoryStarter-Developer-Setup-0.1.9-build53.exe",
+          "sha256": "35bd28f76f4dea7d5b13a21e88457e710229486c45e66ffa366906957a42d988",
+          "size": 47876571,
           "kind": "developer",
           "backend": "production",
-          "signature": "bbJvZlEPybYk6LTxBwa9r8t49mw4sClOUjtnTxnb8fkf9gU6vmclA0iW/NjfpqQ5n1JSo/HvPxjPqKZXz0aVBg=="
+          "signature": "N+4/XiOYLP7u6NiBJOHy5GmXryDwVCVupNlsmRGE09vxExHbD36psQ+/H3XbOMDA2IsFcbWlL2HS10rMMB1mCA=="
         }
       }
     },
