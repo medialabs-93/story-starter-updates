@@ -4,12 +4,12 @@
     <title>Story Starter (developer)</title>
     <item>
       <title>Version 0.1.9</title>
-      <pubDate>Mon, 21 Dec 2026 17:55:59 +0000</pubDate>
-      <sparkle:version>50</sparkle:version>
+      <pubDate>Tue, 22 Dec 2026 05:11:51 +0000</pubDate>
+      <sparkle:version>51</sparkle:version>
       <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Freethought: Cut, Copy and Paste a card or an idea, and paste it on another board (Cmd+X, Cmd+C, Cmd+V, the Edit menu, or the Paste button)</li><li>A pasted idea keeps its text and colour; Undo takes a paste back off</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build50-mac-developer/Story-Starter-0.1.9-build50-developer.zip" length="54049455" type="application/octet-stream" sparkle:edSignature="qeuBhwKDlI8IzM53hPhM2OJW2i0wwelUzF+ZZA054QjzN/Ao1spCGX+UUWpqHOjle/HLgjahZy1g260cTEPrCw=="/>
+      <description><![CDATA[<ul><li>Outline: Link to a script… pairs your scenes with the headings of a script you already wrote. Script page: zoom in and out (− 100% +, or Cmd = / Cmd − / Cmd 0). Reports now open in the app, with Save PDF… and Print….</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build51-mac-developer/Story-Starter-0.1.9-build51-developer.zip" length="54078733" type="application/octet-stream" sparkle:edSignature="/hBK/QyIFdkEkxMLgoqYbMKkq7/CQuA3QYDMguzVST1wW77aAbiCS4NF+/JqQ9L1gCIoRT0C0wXNTyLMq66HCQ=="/>
     </item>
   </channel>
 </rss>
