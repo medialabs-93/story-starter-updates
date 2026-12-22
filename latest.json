@@ -24,19 +24,23 @@
     },
     "stable": {
       "version": "0.1.0",
-      "build": 49,
-      "released": "2026-12-21",
+      "build": 54,
+      "released": "2026-12-22",
       "notes": [
-        "Public Beta update: the Script page has a simpler toolbar and a pages card; clicking a dialogue or action line no longer reflows it; the yellow outline that appeared around the window while typing is gone"
+        "Public Beta update:",
+        "Freethought: Cut, Copy and Paste a card or an idea, and paste it on another board (Ctrl+X, Ctrl+C, Ctrl+V, the Edit menu, or the Paste button); a pasted idea keeps its text and colour, and Undo takes a paste back off",
+        "Outline: Link to a script… pairs your scenes with the headings of a script you've already written; an empty Outline says how to add scenes first",
+        "Script page: zoom always in sight (− 100% +, or Ctrl + =, Ctrl + - and Ctrl + 0)",
+        "Reports open in the app, in a big window that shows how many pages they came to, with Save PDF… and Print…"
       ],
       "downloads": {
         "windows": {
-          "url": "https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build49/StoryStarter-Setup-0.1.0-build49.exe",
-          "sha256": "bca3a4f7c0763beaf8ec512452d888d109855940f84692b612ecc668055a6082",
-          "size": 47471804,
+          "url": "https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build54/StoryStarter-Setup-0.1.0-build54.exe",
+          "sha256": "f951e557a1ecc9fe2ee56602109fca5dd06df2cd668dacf6838705d29ec0d522",
+          "size": 47498242,
           "kind": "public",
           "backend": "production",
-          "signature": "gQr+tkp5yuboylc8FrqIcfIZYY2YSNAA3jwKspTDXm+aDNWKiNTk8hcJZ/g+8PPu0ilcDe+4U8CnWTDrEXzPBA=="
+          "signature": "V2O7oJuPHMNF5m+RKNmql8aYJG4gTyYUBMNa1LsLA8sBtTd1c7+TFffAug98FdyypoGY1MwDc+hhldWCd5CEAg=="
         }
       }
     }
