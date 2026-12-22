@@ -4,12 +4,12 @@
     <title>Story Starter (stable)</title>
     <item>
       <title>Version 0.1.0</title>
-      <pubDate>Mon, 21 Dec 2026 06:00:24 +0000</pubDate>
-      <sparkle:version>49</sparkle:version>
+      <pubDate>Tue, 22 Dec 2026 05:35:20 +0000</pubDate>
+      <sparkle:version>52</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Clicking a dialogue or action line no longer reflows it. The yellow outline that appeared around the window while typing is gone. The Script page has a simpler toolbar and a pages card.</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build49-mac/Story-Starter-0.1.0-build49.zip" length="52953806" type="application/octet-stream" sparkle:edSignature="c/u4diF2Y+TdXGOd3J8KaqgXXt0FUTDvLl0PgFuXzIv9KB6tvOkVOEbsOcgxYF6C8uB6V5Um3ffdLR/zz25TCw=="/>
+      <description><![CDATA[<ul><li>Outline: Link to a script… pairs your scenes with the headings of a script you already wrote. Script page: zoom in and out (− 100% +, or Cmd = / Cmd − / Cmd 0). Reports now open in the app, with Save PDF… and Print…. Plus Freethought Cut, Copy and Paste between boards.</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build52-mac/Story-Starter-0.1.0-build52.zip" length="52990213" type="application/octet-stream" sparkle:edSignature="4s3cocvD2P/NiP93SI9WhwnZEfVdXoBZLyhmffLZBiMRZTtBqlPglZqQmyJq3s9yA8DKagq9eR/Xuw1DloYpCg=="/>
     </item>
   </channel>
 </rss>
