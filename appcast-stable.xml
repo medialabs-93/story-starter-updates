@@ -4,12 +4,12 @@
     <title>Story Starter (stable)</title>
     <item>
       <title>Version 0.1.0</title>
-      <pubDate>Tue, 22 Dec 2026 05:35:20 +0000</pubDate>
-      <sparkle:version>52</sparkle:version>
+      <pubDate>Tue, 22 Dec 2026 16:18:02 +0000</pubDate>
+      <sparkle:version>54</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Outline: Link to a script… pairs your scenes with the headings of a script you already wrote. Script page: zoom in and out (− 100% +, or Cmd = / Cmd − / Cmd 0). Reports now open in the app, with Save PDF… and Print…. Plus Freethought Cut, Copy and Paste between boards.</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build52-mac/Story-Starter-0.1.0-build52.zip" length="52990213" type="application/octet-stream" sparkle:edSignature="4s3cocvD2P/NiP93SI9WhwnZEfVdXoBZLyhmffLZBiMRZTtBqlPglZqQmyJq3s9yA8DKagq9eR/Xuw1DloYpCg=="/>
+      <description><![CDATA[<ul><li>Reports open in a bigger window and show how many pages they came to. Outline: Link to a script… now says when the Outline has no scenes yet, and how to add them.</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build54-mac/Story-Starter-0.1.0-build54.zip" length="52995043" type="application/octet-stream" sparkle:edSignature="aLEaHM/AWX6OBluFptq8EYTuqgZaTelkDqyBioI/6aTpvWq0u4w69rj2dubi8xfjx+DiG8545249mC9U0xbZBg=="/>
     </item>
   </channel>
 </rss>
