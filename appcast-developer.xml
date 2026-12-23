@@ -4,12 +4,12 @@
     <title>Story Starter (developer)</title>
     <item>
       <title>Version 0.1.9</title>
-      <pubDate>Tue, 22 Dec 2026 16:10:31 +0000</pubDate>
-      <sparkle:version>53</sparkle:version>
+      <pubDate>Wed, 23 Dec 2026 03:24:14 +0000</pubDate>
+      <sparkle:version>55</sparkle:version>
       <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Reports open in a bigger window and show how many pages they came to. Outline: Link to a script… now says when the Outline has no scenes yet, and how to add them.</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build53-mac-developer/Story-Starter-0.1.9-build53-developer.zip" length="54081792" type="application/octet-stream" sparkle:edSignature="xttLaQZbr77q0XDp1o8Zxsk/zg6kD7fdmJ+LXKpfkVrwAlk+JRj09yfEEMJkJBK98ccZLk1NVYJZxSFuN6DAAA=="/>
+      <description><![CDATA[<ul><li>Classic Help matches the app: no Cards view, Write opens the way your story is written, Edit | Preview | Fountain switch, Start from the outline.</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build55-mac-developer/Story-Starter-0.1.9-build55-developer.zip" length="54094689" type="application/octet-stream" sparkle:edSignature="J9JZX5+3YRa2Gp+pyozPY5tf2WKWIY1++Yruk4+AnCb8/Yzjej107f90B6SuKNUWi/NTZAdXz+4M6zfDe2buAw=="/>
     </item>
   </channel>
 </rss>
