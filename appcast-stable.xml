@@ -4,12 +4,12 @@
     <title>Story Starter (stable)</title>
     <item>
       <title>Version 0.1.0</title>
-      <pubDate>Tue, 22 Dec 2026 16:18:02 +0000</pubDate>
-      <sparkle:version>54</sparkle:version>
+      <pubDate>Wed, 23 Dec 2026 04:45:41 +0000</pubDate>
+      <sparkle:version>57</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Reports open in a bigger window and show how many pages they came to. Outline: Link to a script… now says when the Outline has no scenes yet, and how to add them.</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build54-mac/Story-Starter-0.1.0-build54.zip" length="52995043" type="application/octet-stream" sparkle:edSignature="aLEaHM/AWX6OBluFptq8EYTuqgZaTelkDqyBioI/6aTpvWq0u4w69rj2dubi8xfjx+DiG8545249mC9U0xbZBg=="/>
+      <description><![CDATA[<ul><li>Zooming in on the script page now scrolls sideways inside the page area and keeps your place. Pasting on a board never lands on top of another card. The page list on Free Write lines up. Clearer message when a script has no scene headings yet.</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.0-build57-mac/Story-Starter-0.1.0-build57.zip" length="55007744" type="application/octet-stream" sparkle:edSignature="zhzYtDg6Lib9GOVIDW7rrK5qJ0wCTz68ldAeuNwpc25Tc3CKRBtp7KIR2JN94FKApBlKi4bdP7oPBODcPv4ABw=="/>
     </item>
   </channel>
 </rss>
