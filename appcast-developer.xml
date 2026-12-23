@@ -4,12 +4,12 @@
     <title>Story Starter (developer)</title>
     <item>
       <title>Version 0.1.9</title>
-      <pubDate>Wed, 23 Dec 2026 03:24:14 +0000</pubDate>
-      <sparkle:version>55</sparkle:version>
+      <pubDate>Wed, 23 Dec 2026 15:55:22 +0000</pubDate>
+      <sparkle:version>56</sparkle:version>
       <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Classic Help matches the app: no Cards view, Write opens the way your story is written, Edit | Preview | Fountain switch, Start from the outline.</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build55-mac-developer/Story-Starter-0.1.9-build55-developer.zip" length="54094689" type="application/octet-stream" sparkle:edSignature="J9JZX5+3YRa2Gp+pyozPY5tf2WKWIY1++Yruk4+AnCb8/Yzjej107f90B6SuKNUWi/NTZAdXz+4M6zfDe2buAw=="/>
+      <description><![CDATA[<ul><li>Classic walk fixes: page names, the Ideas list lines up, Preferences help shows whole, Help pictures in the Classic look. Zooming the script page scrolls sideways and keeps your place. A paste on Freethought never lands on top of a card.</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build56-mac-developer/Story-Starter-0.1.9-build56-developer.zip" length="56092125" type="application/octet-stream" sparkle:edSignature="14j7lPsoB89STpzE3F4q+W2VPQrAfX+r4NCcgwpgySG2bvlVNJw7TiAE5Se8WfL1C055Hlir1W0/Dq3wXig3Ag=="/>
     </item>
   </channel>
 </rss>
