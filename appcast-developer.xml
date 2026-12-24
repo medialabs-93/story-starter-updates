@@ -4,12 +4,12 @@
     <title>Story Starter (developer)</title>
     <item>
       <title>Version 0.1.9</title>
-      <pubDate>Wed, 23 Dec 2026 17:44:55 +0000</pubDate>
-      <sparkle:version>58</sparkle:version>
+      <pubDate>Thu, 24 Dec 2026 16:07:24 +0000</pubDate>
+      <sparkle:version>59</sparkle:version>
       <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Try the new Pro interface: Preferences › Interface › Pro. An icon rail that opens to names, a top bar with search, and a status bar with your word count. Classic stays the default.</li></ul>]]></description>
-      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build58-mac-developer/Story-Starter-0.1.9-build58-developer.zip" length="56204537" type="application/octet-stream" sparkle:edSignature="0oWWY632ZXm1jOxkyRmhfzwFZ1gBQPNOiXpEGTuYqp33mV7XumOMML4sCY7aZbZnjyf6ONXxLFVDrXd53TGDCQ=="/>
+      <description><![CDATA[<ul><li>Pro interface, step 2: serif page titles with a small caps group line, caps field labels, softer 6 px corners, and Help that names the rail. Try it in Preferences › Interface › Pro. Classic is unchanged.</li></ul>]]></description>
+      <enclosure url="https://github.com/medialabs-93/story-starter-updates/releases/download/v0.1.9-build59-mac-developer/Story-Starter-0.1.9-build59-developer.zip" length="56532424" type="application/octet-stream" sparkle:edSignature="0syuQI6egX/K/DeH37ffz2rOvl8X36b4FCq+XIJwH8Lt8J65id2BJGyR4JnLgP644mF5polibDAn/KLuw1sLAw=="/>
     </item>
   </channel>
 </rss>
